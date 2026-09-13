@@ -1,171 +1,389 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0A66C2&height=250&section=header&text=Shaik%20Saida%20Vali&fontSize=60&fontAlignY=35&desc=Cyber%20Security%20%7C%20Cloud%20Architecture%20%7C%20Data%20Analytics&descAlignY=55&descSize=20&fontColor=ffffff" alt="Header Banner"/>
+<!-- Animated Header -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:00C6FF,100:7F5AF0&height=280&section=header&text=SHAIK%20SAIDA%20VALI&fontSize=52&fontAlignY=35&desc=CYBERSECURITY%20%7C%20CLOUD%20%7C%20DATA%20ANALYTICS&descAlignY=55&descSize=18&fontColor=ffffff&animation=fadeIn" width="100%"/>
+
+<!-- Typing Animation -->
+
+<a href="https://github.com/urstrulysaida">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=750&lines=Cybersecurity+Enthusiast+%F0%9F%94%90;Cloud+%26+DevOps+Learner+%E2%98%81%EF%B8%8F;Data+Analytics+Explorer+%F0%9F%93%8A;Python+Developer+%F0%9F%90%8D;Building+Secure+%26+Scalable+Systems+%F0%9F%9A%80" alt="Typing SVG"/>
+</a>
 
 <br/>
 
-**B.Tech Computer Science & Engineering · Cyber Security Specialization**
+<img src="https://komarev.com/ghpvc/?username=urstrulysaida&label=PROFILE+VIEWS&color=0A66C2&style=for-the-badge" alt="Profile Views"/>
 
-📍 Avulavaripalem, Guntur, Andhra Pradesh — 522411 &nbsp;|&nbsp; 📞 +91 7674012184
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/shaiksaidavali">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:shaiksaidavali.in@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://sites.google.com/view/shaiksaidavali/home">
+<img src="https://img.shields.io/badge/Portfolio-Visit-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://docs.google.com/document/d/1UBfhBcEI_hzWj1KOlvlD4vjbkhmVV1ZNFayQrkroXZA/edit?usp=sharing">
+<img src="https://img.shields.io/badge/Resume-View-4285F4?style=for-the-badge&logo=googledrive&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+# 👨‍💻 About Me
+
+```python
+class SaidaVali:
+
+    name = "Shaik Saida Vali"
+    education = "B.Tech CSE — Cyber Security"
+    graduation = 2026
+
+    interests = [
+        "🔐 Cybersecurity",
+        "☁️ Cloud Architecture",
+        "⚙️ DevOps & CI/CD",
+        "📊 Data Analytics",
+        "🌐 IoT",
+        "🐍 Python"
+    ]
+
+    currently_learning = [
+        "Google Cloud",
+        "Kubernetes",
+        "Docker",
+        "Cloud Security",
+        "System Design"
+    ]
+
+    goal = "Build secure, scalable and intelligent systems 🚀"
+```
+
+🎓 **B.Tech Computer Science & Engineering — Cyber Security**
+
+🏫 Kakinada Institute of Engineering and Technology
+📍 Kakinada–Korangi, Andhra Pradesh
+🎯 Graduation: **2026**
+
+I am passionate about **cybersecurity, cloud infrastructure, DevOps, and data analytics**, with hands-on experience through internships, certifications, and technical projects.
+
+---
+
+# 🧠 What I'm Working On
+
+<div align="center">
+
+|     🔐 Cybersecurity     |      ☁️ Cloud      |  ⚙️ DevOps |  📊 Analytics  |
+| :----------------------: | :----------------: | :--------: | :------------: |
+|      Ethical Hacking     |    Google Cloud    |   Docker   |     Python     |
+| Vulnerability Assessment |         GKE        | Kubernetes |    Power BI    |
+|     Network Security     | Cloud Architecture |    CI/CD   | Data Analytics |
+
+</div>
+
+---
+
+# 🛠️ Tech Stack
+
+### 💻 Programming
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python" height="55"/>
+</p>
+
+### ☁️ Cloud & Infrastructure
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=gcp,docker,kubernetes" height="55"/>
+</p>
+
+### 🔐 Cybersecurity
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Cybersecurity-0A66C2?style=for-the-badge&logo=hackthebox&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ethical%20Hacking-111111?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Network%20Security-7F5AF0?style=for-the-badge&logo=protonvpn&logoColor=white"/>
+
+</p>
+
+### 📊 Data & Analytics
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Data%20Analytics-4285F4?style=for-the-badge&logo=googleanalytics&logoColor=white"/>
+
+</p>
+
+---
+
+# 💼 Professional Experience
+
+### 🔐 Cybersecurity & Ethical Hacking — Innovate Intern
+
+📅 **May 2025 – July 2025**
+⏱️ **10 Weeks**
+
+* 🔍 Cybersecurity fundamentals
+* 🛡️ Ethical hacking methodologies
+* 🔎 Vulnerability assessment
+* 🌐 Network security concepts
+
+<a href="https://drive.google.com/file/d/1LkavkbMS0g6BfP-QAjf9C9QE_IsrGSVv/view?usp=drive_link">
+<img src="https://img.shields.io/badge/📜%20View%20Certificate-0A66C2?style=for-the-badge"/>
+</a>
+
+---
+
+### ☁️ Cloud Computing — Google Cloud Platform
+
+📅 **March 2025 – May 2025**
+⏱️ **8 Weeks**
+
+* ☁️ Cloud architecture
+* 🚀 Cloud deployment
+* 🏗️ Infrastructure management
+* 🔐 Cloud security concepts
+
+<a href="https://drive.google.com/file/d/1xbeF-RusGvEKylOF6wELgnYVunS5x8RO/view?usp=drive_link">
+<img src="https://img.shields.io/badge/📜%20View%20Certificate-4285F4?style=for-the-badge"/>
+</a>
+
+---
+
+### 🌐 Internet of Things — Innovate Intern
+
+📅 **October 2024 – February 2025**
+⏱️ **16 Weeks**
+
+* 📡 Sensor integration
+* 📊 Real-time data collection
+* 🔌 Embedded systems
+* 🌐 IoT architecture
+
+<a href="https://drive.google.com/file/d/1d1Rgjnw9mvVhVQJCXOZSz5bQRpthl33-/view?usp=drive_link">
+<img src="https://img.shields.io/badge/📜%20View%20Certificate-00A86B?style=for-the-badge"/>
+</a>
+
+---
+
+# 🚀 Featured Projects
+
+## 🔐 Password Strength Tester
+
+A security-focused tool designed to evaluate password strength using complexity and entropy analysis.
+
+**Focus:**
+`Python` `Cybersecurity` `Password Security` `Entropy`
+
+---
+
+## ☁️ Secure Microservices Architecture on GKE
+
+Designed a secure containerized microservices architecture using **Google Kubernetes Engine**.
+
+**Focus:**
+`GCP` `GKE` `Docker` `Kubernetes` `Network Policies` `Cloud Security`
+
+---
+
+## 💧 AquaSense — IoT Water Quality Management
+
+Arduino-based IoT solution for real-time water quality monitoring using multiple sensors.
+
+**Focus:**
+`Arduino` `IoT` `Sensors` `Embedded Systems` `Real-Time Monitoring`
+
+---
+
+# 📜 Professional Certifications
+
+<div align="center">
+
+| 🏆 Certification                   | 🏢 Issuer            |
+| ---------------------------------- | -------------------- |
+| 🔐 Google Cybersecurity            | Google / Coursera    |
+| 📊 Google Data Analytics           | Google / Coursera    |
+| 📈 Google Advanced Data Analytics  | Google / Coursera    |
+| ☁️ AWS Cloud Tech Consultant       | AWS / Coursera       |
+| 📊 Microsoft Power BI Data Analyst | Microsoft / Coursera |
+| 🤖 Google AI                       | Google / Coursera    |
 
 <br/>
 
-[![Email](https://img.shields.io/badge/Email-shaiksaidavali.in%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:shaiksaidavali.in@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/comm/mynetwork/discovery-see-all?usecase=PEOPLE_FOLLOWS&followMember=shaiksaidavali)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0F9D58?style=flat-square&logo=google-chrome&logoColor=white)](https://sites.google.com/view/shaiksaidavali/home)
-[![Resume](https://img.shields.io/badge/Resume-View-4285F4?style=flat-square&logo=google-drive&logoColor=white)](https://docs.google.com/document/d/1UBfhBcEI_hzWj1KOlvlD4vjbkhmVV1ZNFayQrkroXZA/edit?usp=sharing)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/917674012184)
+<a href="https://drive.google.com/drive/folders/1GQHLGxvDyDNZ0qK9evMfOjfEfOn2-fI5A?usp=sharing">
+<img src="https://img.shields.io/badge/🔐%20Google%20Cybersecurity-View-4285F4?style=for-the-badge"/>
+</a>
+
+<a href="https://drive.google.com/drive/folders/1TzByATBWXBvBsjV-bK1dtFmvAgxE2E5c?usp=drive_link">
+<img src="https://img.shields.io/badge/📊%20Google%20Data%20Analytics-View-4285F4?style=for-the-badge"/>
+</a>
+
+<a href="https://drive.google.com/drive/folders/19PpE3C9AG5eBUGssrH_IAGa7RQlTHzUp?usp=drive_link">
+<img src="https://img.shields.io/badge/📈%20Advanced%20Data%20Analytics-View-4285F4?style=for-the-badge"/>
+</a>
+
+<a href="https://drive.google.com/drive/folders/1QVr7fmnA-DpbHwySLg4d1lC8sA1RaURP?usp=drive_link">
+<img src="https://img.shields.io/badge/☁️%20AWS%20Cloud%20Consultant-View-FF9900?style=for-the-badge"/>
+</a>
+
+<a href="https://drive.google.com/drive/folders/1VZU27_VVrs6u3sHe6CFU7ho4OKTGsHtL?usp=sharing">
+<img src="https://img.shields.io/badge/📊%20Microsoft%20Power%20BI-View-F2C811?style=for-the-badge"/>
+</a>
+
+<a href="https://drive.google.com/drive/folders/114g5rflkxgKwQzMhpV8YQek_3SF1uCcG?usp=drive_link">
+<img src="https://img.shields.io/badge/🤖%20Google%20AI-View-4285F4?style=for-the-badge"/>
+</a>
 
 </div>
 
 ---
 
-## About Me
+# 🏫 AICTE Virtual Internships
 
-I am a final-year B.Tech student specializing in **Cyber Security** at Kakinada Institute of Engineering and Technology (KIET), graduating in 2026. With hands-on experience in cloud computing, ethical hacking, IoT, and data analytics, I am actively building a career at the intersection of **cloud infrastructure** and **cybersecurity**.
+<details>
+<summary><b>🔽 View All Virtual Internships</b></summary>
 
-I have completed multiple industry internships and professional certifications, and I am currently deepening my expertise in cloud architecture, system design, and CI/CD pipelines.
+<br/>
 
----
+| 🧑‍💻 Program                            | 🏢 Organization | 📜 Certificate                                                                                |
+| ---------------------------------------- | --------------- | --------------------------------------------------------------------------------------------- |
+| 🌐 Networking Virtual Internship         | Zscaler         | [View](https://drive.google.com/file/d/1AmbBgEeqkv45qOzodPugsVUiaunObl2U/view?usp=drive_link) |
+| 🔐 Network Security Associate            | Fortinet        | [View](https://drive.google.com/file/d/1bGLpt7pwHiEaG9pvlNZnMlv7S35I3q5I/view?usp=drive_link) |
+| 🤖 AI & ML Virtual Internship            | Google          | [View](https://drive.google.com/file/d/1O4RZUHQNE9HKNfz8TmnvIsOb81f5jDwp/view?usp=drive_link) |
+| 🛡️ Ethical Hacking Virtual Internship   | AICTE           | [View](https://drive.google.com/file/d/1gXGAQ-W92tTVBiNBNISdAlXM3tYSF6Z_/view?usp=sharing)    |
+| ⚙️ Automation Virtual Internship         | AICTE           | [View](https://drive.google.com/file/d/1iTvnbJdyDNZzmsNNKVRAK5gixOXWtnzk/view?usp=sharing)    |
+| 📊 Data Analytics with Python & Power BI | AICTE           | [View](https://drive.google.com/file/d/1UJYdCedwbdFuU51XRXuI73fTEqUz_KcI/view?usp=sharing)    |
+| 🏭 Industrial Automation                 | AICTE           | [View](https://drive.google.com/file/d/1ekgysjcx6G8NjQyFLI-SL5mQmp4WBQuD/view?usp=sharing)    |
 
-## 🎓 Education
-
-| Degree | Institution | Location | Year |
-|--------|------------|----------|------|
-| **B.Tech – Computer Science & Engineering** (Cyber Security) | Kakinada Institute of Engineering and Technology | Kakinada–Korangi, AP – 533461 | 2022 – 2026 |
-| **Secondary School Certificate (10th)** | ZPHS School | Dodularu, Guntur, AP – 522410 | Completed |
-
----
-
-## 🛠️ Technical Skills
-
-**Languages & Scripting**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Cloud & Infrastructure**
-
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-
-**Focus Areas:** Cloud Architecture · Cyber Security · Data Analytics · System Design · CI/CD · IoT
+</details>
 
 ---
 
-## 💼 Professional Experience
-
-### Innovate Intern — Cybersecurity & Ethical Hacking
-📅 May 2025 – July 2025 &nbsp;|&nbsp; 10-Week Internship &nbsp;|&nbsp; [![Certificate](https://img.shields.io/badge/Certificate-View-blue?style=flat-square&logo=googledrive)](https://drive.google.com/file/d/1LkavkbMS0g6BfP-QAjf9C9QE_IsrGSVv/view?usp=drive_link)
-
-Completed an intensive internship covering cybersecurity fundamentals, ethical hacking methodologies, and vulnerability assessment techniques.
-
----
-
-### Innovate Intern — Cloud Computing on Google Cloud Platform
-📅 March 2025 – May 2025 &nbsp;|&nbsp; 8-Week Internship &nbsp;|&nbsp; [![Certificate](https://img.shields.io/badge/Certificate-View-orange?style=flat-square&logo=googledrive)](https://drive.google.com/file/d/1xbeF-RusGvEKylOF6wELgnYVunS5x8RO/view?usp=drive_link)
-
-Worked on cloud architecture, deployment strategies, and infrastructure management on GCP.
-
----
-
-### Innovate Intern — Internet of Things
-📅 October 2024 – February 2025 &nbsp;|&nbsp; 16-Week Internship &nbsp;|&nbsp; [![Certificate](https://img.shields.io/badge/Certificate-View-green?style=flat-square&logo=googledrive)](https://drive.google.com/file/d/1d1Rgjnw9mvVhVQJCXOZSz5bQRpthl33-/view?usp=drive_link)
-
-Developed IoT-based solutions focusing on sensor integration, data collection, and embedded systems.
-
----
-
-## 🚀 Projects
-
-### 🔐 Password Strength Tester
-A tool designed to evaluate and improve password security by analyzing complexity, entropy, and vulnerability to common attack vectors.
-
----
-
-### ☁️ Secure Microservices Architecture on Google Kubernetes Engine (GKE)
-Designed and deployed a secure microservices architecture on GKE, implementing best practices for container security, network policies, and service mesh configuration.
-
----
-
-### 💧 Aquasense — IoT-based Water Quality Management System
-Developed an Arduino-based IoT system for real-time water quality monitoring, integrating multiple sensors to detect and report contamination levels.
-
----
-
-## 📜 Certifications
-
-| Certification | Issuer | Link |
-|--------------|--------|------|
-| **Google Cybersecurity** | Google / Coursera | [![View](https://img.shields.io/badge/View-4285F4?style=flat-square&logo=googledrive)](https://drive.google.com/drive/folders/1GQHLGxvDy1Q0kK9evMfOjfEfOn2-fI5A?usp=sharing) |
-| **Google Data Analytics** | Google / Coursera | [![View](https://img.shields.io/badge/View-4285F4?style=flat-square&logo=googledrive)](https://drive.google.com/drive/folders/1TzByATBWXBvBsjV-bK1dtFmvAgxE2E5c?usp=drive_link) |
-| **Google Advanced Data Analytics** | Google / Coursera | [![View](https://img.shields.io/badge/View-4285F4?style=flat-square&logo=googledrive)](https://drive.google.com/drive/folders/19PpE3C9AG5eBUGssrH_IAGa7RQlTHzUp?usp=drive_link) |
-| **AWS Cloud Tech Consultant** | AWS / Coursera | [![View](https://img.shields.io/badge/View-FF9900?style=flat-square&logo=amazonaws)](https://drive.google.com/drive/folders/1QVr7fmnA-DpbHwySLg4d1lC8sA1RaURP?usp=drive_link) |
-| **Microsoft Power BI Data Analyst** | Microsoft / Coursera | [![View](https://img.shields.io/badge/View-F2C811?style=flat-square&logo=powerbi&logoColor=black)](https://drive.google.com/drive/folders/1VZU27_VVrs6u3sHe6CFU7ho4OKTGsHtL?usp=sharing) |
-| **Google AI** | Google / Coursera | [![View](https://img.shields.io/badge/View-4285F4?style=flat-square&logo=google)](https://drive.google.com/drive/folders/114g5rflkxgKwQzMhpV8YQek_3SF1uCcG?usp=drive_link) |
-
----
-
-## 🏫 AICTE Virtual Internships
-
-| Program | Issuer | Certificate |
-|---------|--------|-------------|
-| **Networking Virtual Internship** | Zscaler | [![View](https://img.shields.io/badge/View-blueviolet?style=flat-square)](https://drive.google.com/file/d/1AmbBgEeqkv45qOzodPugsVUiaunObl2U/view?usp=drive_link) |
-| **Network Security Associate** | Fortinet | [![View](https://img.shields.io/badge/View-red?style=flat-square)](https://drive.google.com/file/d/1bGLpt7pwHiEaG9pvlNZnMlv7S35I3q5I/view?usp=drive_link) |
-| **AI & ML Virtual Internship** | Google | [![View](https://img.shields.io/badge/View-green?style=flat-square)](https://drive.google.com/file/d/1O4RZUHQNE9HKNfz8TmnvIsOb81f5jDwp/view?usp=drive_link) |
-| **Ethical Hacking Virtual Internship** | AICTE | [![View](https://img.shields.io/badge/View-black?style=flat-square)](https://drive.google.com/file/d/1gXGAQ-W92tTVBiNBNISdAlXM3tYSF6Z_/view?usp=sharing) |
-| **Automation Virtual Internship** | AICTE | [![View](https://img.shields.io/badge/View-informational?style=flat-square)](https://drive.google.com/file/d/1iTvnbJdyDNZzmsNNKVRAK5gixOXWtnzk/view?usp=sharing) |
-| **Data Analytics with Python & Power BI** | AICTE | [![View](https://img.shields.io/badge/View-yellow?style=flat-square)](https://drive.google.com/file/d/1UJYdCedwbdFuU51XRXuI73fTEqUz_KcI/view?usp=sharing) |
-| **Industrial Automation Virtual Internship** | AICTE | [![View](https://img.shields.io/badge/View-orange?style=flat-square)](https://drive.google.com/file/d/1ekgysjcx6G8NjQyFLI-SL5mQmp4WBQuD/view?usp=sharing) |
-
----
-
-## 🏅 Credential Profiles
-
-[![Credly](https://img.shields.io/badge/Credly-View%20Badges-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/shaik-saida-vali./badges)
-[![Google Developers](https://img.shields.io/badge/Google%20Developers-View%20Profile-4285F4?style=flat-square&logo=google&logoColor=white)](https://g.dev/urstrulysaida)
-
----
-
-## 📊 GitHub Activity
+# 🏅 Credential Profiles
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=urstrulysaida&theme=github-compact)
+<a href="https://www.credly.com/users/shaik-saida-vali./badges">
+<img src="https://img.shields.io/badge/Credly-View%20Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white"/>
+</a>
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=urstrulysaida&theme=flat&margin-w=10&margin-h=10&no-bg=true)
+<a href="https://g.dev/urstrulysaida">
+<img src="https://img.shields.io/badge/Google%20Developers-Profile-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 🎯 Goals & Roadmap
+# 📊 GitHub Analytics
 
-- [ ] Achieve **Google Cloud Professional Architect** Certification
-- [ ] Complete **10+ Cloud & DevOps Projects**
-- [ ] Contribute to **Open Source Cloud Tools**
-- [ ] Reach **Top 1000** in LeetCode Contests
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=urstrulysaida&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=urstrulysaida&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=urstrulysaida&theme=tokyonight&hide_border=true" width="70%"/>
+
+</div>
 
 ---
 
-## 🌐 Connect
 
-<div align="left">
-  <a href="https://in.linkedin.com/in/shaiksaidavali" target="_blank">
-    <img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" width="36" height="36"/>
-  </a>
-  &nbsp;
-  <a href="mailto:shaiksaidavali.in@gmail.com">
-    <img src="https://img.icons8.com/color/48/000000/gmail.png" alt="Gmail" width="36" height="36"/>
-  </a>
-  &nbsp;
-  <a href="https://wa.me/917674012184">
-    <img src="https://img.icons8.com/color/48/000000/whatsapp.png" alt="WhatsApp" width="36" height="36"/>
-  </a>
+---
+
+# 🎯 2026 Roadmap
+
+```text
+🔐 Cybersecurity
+████████████████████░░ 90%
+
+☁️ Google Cloud
+████████████████░░░░░ 80%
+
+⚙️ DevOps & Kubernetes
+██████████████░░░░░░░ 70%
+
+📊 Data Analytics
+████████████████░░░░░ 80%
+
+💻 Open Source
+██████████░░░░░░░░░░░ 50%
+```
+
+### 🚀 Goals
+
+* [ ] ☁️ Google Cloud Professional Cloud Architect
+* [ ] 🔐 Advanced Cybersecurity Projects
+* [ ] ⚙️ Build production-ready CI/CD pipelines
+* [ ] 🐳 Deploy more applications with Docker & Kubernetes
+* [ ] 🌐 Contribute to Open Source
+* [ ] 💻 Build 10+ Cloud & DevOps projects
+* [ ] 🧠 Improve problem solving & DSA
+* [ ] 🏆 Reach Top 1000 in LeetCode contests
+
+---
+
+# 💡 Current Learning
+
+<div align="center">
+
+`☁️ Cloud Architecture`
+`🔐 Cloud Security`
+`🐳 Docker`
+`☸️ Kubernetes`
+`⚙️ CI/CD`
+`🏗️ System Design`
+`🐍 Advanced Python`
+`📊 Data Analytics`
+
+</div>
+
+---
+
+# 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/shaiksaidavali">
+<img src="https://skillicons.dev/icons?i=linkedin" width="50"/>
+</a>
+&nbsp;&nbsp;
+<a href="mailto:shaiksaidavali.in@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="50"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://sites.google.com/view/shaiksaidavali/home">
+<img src="https://img.icons8.com/color/96/google-logo.png" width="50"/>
+</a>
+
+<br/><br/>
+
+📍 **Andhra Pradesh, India**
+💼 **Open to opportunities in Cybersecurity, Cloud & Data Analytics**
+
 </div>
 
 ---
 
 <div align="center">
-  <sub>© 2025 Shaik Saida Vali · Open to opportunities in Cloud, Cybersecurity & Data Analytics</sub>
+
+### 💭 *"Learn. Build. Secure. Scale."* 🚀
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:00C6FF,100:0A66C2&height=120&section=footer"/>
+
 </div>
