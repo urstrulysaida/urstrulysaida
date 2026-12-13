@@ -1,6 +1,4 @@
-from pathlib import Path
-
-readme = r'''<div align="center">
+<div align="center">
 
 <!-- ✨ Animated hero banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A2F,35:0B7285,70:20C997,100:6C63FF&height=240&section=header&text=SHAIK%20SAIDA%20VALI&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=☁️%20CLOUD%20%7C%20⚙️%20DEVOPS%20%7C%20🔐%20CYBERSECURITY&descAlignY=58&descSize=17&animation=twinkling" width="100%" alt="Animated profile banner"/>
